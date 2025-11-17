@@ -1,0 +1,23 @@
+<svg width="337" height="113" viewBox="0 0 337 113" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<foreignObject x="-7.1" y="-7.1" width="350.615" height="127.2"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(3.55px);clip-path:url(#bgblur_0_20_18676_clip_path);height:100%;width:100%"></div></foreignObject><path data-figma-bg-blur-radius="7.1" d="M323.5 0.499986L323.5 0.999986C323.5 7.57164 328.843 12.915 335.415 12.915L335.915 12.915L335.915 100.085L335.415 100.085C328.843 100.085 323.5 105.428 323.5 112L323.5 112.5L12.915 112.5L12.915 112C12.915 105.428 7.57165 100.085 0.999999 100.085L0.499999 100.085L0.499996 12.915L0.999996 12.915C7.57165 12.915 12.915 7.57165 12.915 0.999999L12.915 0.499999L323.5 0.499986Z" fill="url(#paint0_radial_20_18676)" fill-opacity="0.8" stroke="#3B4254"/>
+<mask id="mask0_20_18676" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="1" y="1" width="335" height="111">
+<path d="M323 1.00001L13.4148 1.00001C13.4148 7.8478 7.84786 13.4147 1.00007 13.4147L0.999999 99.5853C7.84779 99.5853 13.4147 105.152 13.4147 112L323 112C323 105.152 328.567 99.5853 335.415 99.5853L335.415 13.4147C328.567 13.4147 323 7.8478 323 1.00001Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_20_18676)">
+<rect x="-81" y="1" width="431" height="347" fill="url(#pattern0_20_18676)"/>
+</g>
+<path d="M317.464 3.70006L17.8295 3.70007C17.8295 10.5479 12.2626 16.1148 5.41479 16.1148L5.4148 95.5853C12.2626 95.5853 17.8295 101.152 17.8295 108L317.464 108C317.464 101.152 323.031 95.5853 329.879 95.5853L329.879 16.1147C323.031 16.1147 317.464 10.5479 317.464 3.70006Z" stroke="#F9DCA0" stroke-miterlimit="10"/>
+<path d="M327.81 93.6637C321.504 94.5505 316.479 99.5755 315.543 105.931L19.7508 105.931C18.864 99.6248 13.839 94.5998 7.48389 93.6638L7.48388 18.0359C13.7898 17.1491 18.8148 12.1241 19.7508 5.76897L315.543 5.76895C316.429 12.0748 321.454 17.0998 327.81 18.0359L327.81 93.6637Z" stroke="#F9DCA0" stroke-miterlimit="10"/>
+<defs>
+<clipPath id="bgblur_0_20_18676_clip_path" transform="translate(7.1 7.1)"><path d="M323.5 0.499986L323.5 0.999986C323.5 7.57164 328.843 12.915 335.415 12.915L335.915 12.915L335.915 100.085L335.415 100.085C328.843 100.085 323.5 105.428 323.5 112L323.5 112.5L12.915 112.5L12.915 112C12.915 105.428 7.57165 100.085 0.999999 100.085L0.499999 100.085L0.499996 12.915L0.999996 12.915C7.57165 12.915 12.915 7.57165 12.915 0.999999L12.915 0.499999L323.5 0.499986Z"/>
+</clipPath><pattern id="pattern0_20_18676" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_20_18676" transform="matrix(0.0005 0 0 0.000621037 0 -0.121037)"/>
+</pattern>
+<radialGradient id="paint0_radial_20_18676" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(335.415 112) rotate(-90) scale(111 2399.34)">
+<stop stop-color="#492E25"/>
+<stop offset="0.5" stop-color="#14131B"/>
+<stop offset="1" stop-color="#191F2F"/>
+</radialGradient>
+<image id="image0_20_18676" width="2000" height="2000" preserveAspectRatio="none" href="holly_avatar.webp"/>
+</defs>
+</svg>
