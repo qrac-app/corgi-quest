@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-family-sans: "Marcellus", -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+}
+
+/* Set Marcellus as default font for all elements */
+* {
+  font-family: "Marcellus", -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+}
+
+html {
+  background-color: #121216;
+}
+
+body {
+  @apply m-0;
+  background-color: #121216;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+/* Toast slide-in animation */
+@keyframes slide-in {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.3s ease-out;
+}
+
+/* Level-up celebration animations - Requirements: 5.8 */
+/* Using scale3d for GPU acceleration */
+@keyframes level-up {
+  0% {
+    transform: scale3d(1, 1, 1);
+    filter: drop-shadow(0 0 0px rgba(255, 255, 255, 0));
+  }
+  25% {
+    transform: scale3d(1.15, 1.15, 1);
+    filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+  50% {
+    transform: scale3d(1.1, 1.1, 1);
+    filter: drop-shadow(0 0 25px rgba(255, 255, 255, 1));
+  }
+  75% {
+    transform: scale3d(1.15, 1.15, 1);
+    filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+  }
+  100% {
+    transform: scale3d(1, 1, 1);
+    filter: drop-shadow(0 0 0px rgba(255, 255, 255, 0));
+  }
+}
+
+@keyframes pulse-ring {
+  0%, 100% {
+    stroke-width: 4;
+    opacity: 1;
+  }
+  50% {
+    stroke-width: 6;
+    opacity: 0.8;
+  }
+}
+
+.animate-level-up {
+  animation: level-up 6s ease-in-out;
+  will-change: transform, filter;
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 1s ease-in-out infinite;
+}
+
+/* Voice visualizer glow animation */
+@keyframes voice-glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 10px rgba(245, 195, 95, 0.5));
+  }
+  50% {
+    filter: drop-shadow(0 0 25px rgba(245, 195, 95, 0.9));
+  }
+}
+
+@keyframes voice-glow-active {
+  0%, 100% {
+    filter: drop-shadow(0 0 20px rgba(255, 241, 171, 0.8)) drop-shadow(0 0 40px rgba(252, 213, 135, 0.6));
+  }
+  50% {
+    filter: drop-shadow(0 0 30px rgba(255, 241, 171, 1)) drop-shadow(0 0 60px rgba(252, 213, 135, 0.8));
+  }
+}
+
+@keyframes voice-glow-speaking {
+  0%, 100% {
+    filter: drop-shadow(0 0 20px rgba(96, 165, 250, 0.8)) drop-shadow(0 0 40px rgba(147, 197, 253, 0.6));
+  }
+  50% {
+    filter: drop-shadow(0 0 30px rgba(96, 165, 250, 1)) drop-shadow(0 0 60px rgba(147, 197, 253, 0.8));
+  }
+}
+
+.animate-voice-glow {
+  animation: voice-glow 2s ease-in-out infinite;
+}
+
+.animate-voice-glow-active {
+  animation: voice-glow-active 1.5s ease-in-out infinite;
+}
+
+.animate-voice-glow-speaking {
+  animation: voice-glow-speaking 1.5s ease-in-out infinite;
+}
+
+/* Voice visualizer ring pulse - Requirements: 5.8 */
+@keyframes ring-pulse {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale3d(1, 1, 1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale3d(1.05, 1.05, 1);
+  }
+}
+
+.animate-ring-pulse {
+  animation: ring-pulse 2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Floating XP animation - Requirements: 1.3, 1.6, 5.8 */
+/* Using translate3d for GPU acceleration */
+@keyframes float-up-flashy {
+  0% {
+    transform: translate3d(-50%, -50%, 0) translateY(0) scale(0.5);
+    opacity: 0;
+  }
+  15% {
+    transform: translate3d(-50%, -50%, 0) translateY(-10px) scale(1.3);
+    opacity: 1;
+  }
+  30% {
+    transform: translate3d(-50%, -50%, 0) translateY(-20px) scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-50%, -50%, 0) translateY(-80px) scale(1);
+    opacity: 0;
+  }
+}
+
+.floating-xp {
+  animation: float-up-flashy 2s ease-out forwards;
+  will-change: transform, opacity;
+}
+
+/* Pulse animations for daily goals - Requirements: 2.3, 2.4, 2.5, 5.8 */
+/* Using transform for GPU acceleration */
+@keyframes pulse-normal {
+  0%, 100% {
+    transform: scale3d(1, 1, 1);
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+  }
+  50% {
+    transform: scale3d(1.05, 1.05, 1);
+    box-shadow: 0 0 20px var(--pulse-color);
+  }
+}
+
+.animate-pulse-normal {
+  animation: pulse-normal 1s ease-out;
+  will-change: transform, box-shadow;
+}
+
+.animate-pulse-celebration {
+  /* No animation - just static border color */
+}
+
+/* Hide scrollbar but keep functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
